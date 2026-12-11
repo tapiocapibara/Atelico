@@ -1,0 +1,5 @@
+{
+  "name": "Atelier",
+  "description": "Digital drawing studio with layers, custom brushes, and timelapse recording.",
+  "requestFramePermissions": []
+}
